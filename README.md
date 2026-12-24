@@ -69,4 +69,4 @@ The `Release` workflow tests the extension, packages it and publishes a GitHub r
 
 ## License
 
-[Fordima Public License (FPL)](LICENSE).
+[MIT License](LICENSE).
